@@ -1,10 +1,9 @@
-import '../stylesheets/Header.css'
-import { Header } from '../componentes/Cabecera'
+import { Cabecera } from '../componentes/Cabecera'
 
 export const Header = () => {
     return (
         <>
-
+        <Cabecera/>
         </>
     )
 }
